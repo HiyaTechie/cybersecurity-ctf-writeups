@@ -39,7 +39,7 @@ After submitting the hash to CrackStation, I successfully obtained the administr
 
 **Screenshot - Password Decoding**
 
-![Password Decoding](password-decoding.png)
+![Password Decoding](password-decode.png)
 
 ## 3. Logging In as Administrator
 
