@@ -256,7 +256,7 @@ It identified a candidate key that produced a readable plaintext matching the ex
 
 ---
 
-## 6. Key Concepts Learned
+## 6. Key Takeaways
 
 Through this challenge, I gained practical experience with:
 
