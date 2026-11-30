@@ -69,11 +69,6 @@ After examining its contents, I successfully retrieved the flag.
 
 ![Manual Page and Flag](flag.png)
 
-**Flag:**
-
-```text
-picoCTF{...}
-```
 
 
 ## 4. Key Takeaways
