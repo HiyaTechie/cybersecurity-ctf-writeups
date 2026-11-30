@@ -67,7 +67,7 @@ After examining its contents, I successfully retrieved the flag.
 
 **Screenshot - Manual Page and Flag**
 
-![Manual Page and Flag](man-useless.png)
+![Manual Page and Flag](flag.png)
 
 **Flag:**
 
