@@ -29,7 +29,7 @@ After successfully establishing the connection, I accessed the remote Linux envi
 
 **Screenshot - Initial Connection**
 
-![Initial Connection](initial-connection.png)
+![Initial Connection](intial-connection.png)
 
 ## 2. Inspecting the Useless File
 
