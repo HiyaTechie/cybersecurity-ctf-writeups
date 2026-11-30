@@ -93,11 +93,7 @@ This successfully granted access to the protected section of the application, wh
 
 ![Flag](flag.png)
 
-**Flag:**
 
-```text
-picoCTF{...}
-```
 
 ## 7. Key Takeaways
 
