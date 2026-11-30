@@ -29,7 +29,7 @@ After successfully establishing the connection, I accessed the remote Linux envi
 
 **Screenshot - Initial Connection**
 
-![Initial Connection](images/initial-connection.png)
+![Initial Connection](initial-connection.png)
 
 ## 2. Inspecting the Useless File
 
@@ -49,7 +49,7 @@ This indicated that the solution involved exploring Linux manual documentation.
 
 **Screenshot - File Contents**
 
-![File View](images/file-view.png)
+![File View](file-view.png)
 
 ## 3. Retrieving the Flag Using the Manual Page
 
@@ -67,7 +67,7 @@ After examining its contents, I successfully retrieved the flag.
 
 **Screenshot - Manual Page and Flag**
 
-![Manual Page and Flag](images/man-useless.png)
+![Manual Page and Flag](man-useless.png)
 
 **Flag:**
 
